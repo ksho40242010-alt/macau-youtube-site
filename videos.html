@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>所有影片 | 澳門 Macau 頻道</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="header">
+  <button class="burger" aria-label="選單">☰</button>
+  <a class="brand" href="index.html"><span class="mark">▶</span><span>MacauTube<small>澳門頻道</small></span></a>
+  <div class="grow">
+    <form class="search" data-search-form>
+      <input data-search-input type="search" placeholder="搜尋澳門景點、美食、世遺" aria-label="搜尋">
+      <button type="submit" aria-label="搜尋">🔍</button>
+    </form>
+  </div>
+  <div class="actions">
+    <button class="icon-btn hide-sm" title="建立">＋</button>
+    <button class="icon-btn" onclick="toggleTheme()" title="切換深淺色"><span data-theme-label>☾</span></button>
+    <button class="icon-btn hide-sm" title="通知">🔔</button>
+    <div class="avatar-sm">澳</div>
+  </div>
+</header>
+
+<nav class="rail">
+  <a href="index.html"><span class="ic">🏠</span>首頁</a>
+  <a href="videos.html" class="active"><span class="ic">🎬</span>影片</a>
+  <a href="videos.html?q=世遺"><span class="ic">🔥</span>發燒</a>
+  <a href="about.html"><span class="ic">ℹ</span>關於澳門</a>
+</nav>
+
+<div class="shell">
+<main class="main">
+
+  <h1 style="font-size:26px;font-weight:700;letter-spacing:-.5px;margin-bottom:6px">所有影片</h1>
+  <p style="color:var(--muted);font-size:13px;margin-bottom:18px"><span data-count>共 9 部影片</span> · 按分類或搜尋關鍵字篩選</p>
+
+  <div class="chips">
+    <button class="chip active" data-cat="全部">全部</button>
+    <button class="chip" data-cat="世遺">世界遺產</button>
+    <button class="chip" data-cat="景點">景點</button>
+    <button class="chip" data-cat="美食">美食</button>
+    <button class="chip" data-cat="城市">城市與夜景</button>
+  </div>
+
+  <div class="grid" data-all-grid></div>
+
+</main>
+
+<footer class="footer">
+  <b>MacauTube · 澳門頻道</b><br>
+  本站為 YouTube 頻道頁面風格的示範作品，並非官方頻道，影片內容為示意，不含實際播放資源。<br>
+  相片取自公開網絡，僅作個人學習與展示用途；景點資料整理自澳門特別行政區政府公開資訊。
+</footer>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>

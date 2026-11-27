@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>澳門 Macau 頻道 | MacauTube</title>
+<meta name="description" content="YouTube 風格的澳門介紹頻道：世界遺產、葡式風情、街頭美食與小城日常。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="header">
+  <button class="burger" aria-label="選單">☰</button>
+  <a class="brand" href="index.html"><span class="mark">▶</span><span>MacauTube<small>澳門頻道</small></span></a>
+  <div class="grow">
+    <form class="search" data-search-form>
+      <input data-search-input type="search" placeholder="搜尋澳門景點、美食、世遺" aria-label="搜尋">
+      <button type="submit" aria-label="搜尋">🔍</button>
+    </form>
+  </div>
+  <div class="actions">
+    <button class="icon-btn hide-sm" title="建立">＋</button>
+    <button class="icon-btn" onclick="toggleTheme()" title="切換深淺色"><span data-theme-label>☾</span></button>
+    <button class="icon-btn hide-sm" title="通知">🔔</button>
+    <div class="avatar-sm">澳</div>
+  </div>
+</header>
+
+<nav class="rail">
+  <a href="index.html" class="active"><span class="ic">🏠</span>首頁</a>
+  <a href="videos.html"><span class="ic">🎬</span>影片</a>
+  <a href="videos.html?q=世遺"><span class="ic">🔥</span>發燒</a>
+  <a href="about.html"><span class="ic">ℹ</span>關於澳門</a>
+</nav>
+
+<div class="shell">
+<main class="main">
+
+  <section class="banner">
+    <img src="assets/skyline.jpg" alt="澳門夜景">
+    <div class="tag">
+      <h2>小城，大世界</h2>
+      <p>33 平方公里，22 處世遺，四百年東西方交會</p>
+    </div>
+  </section>
+
+  <section class="channel-head">
+    <div class="ch-avatar"><span>澳</span><i>▶</i></div>
+    <div class="ch-meta">
+      <h1>澳門 Macau 頻道 <span class="verify">✓</span></h1>
+      <div class="sub">@MacauChannel<span class="dot">·</span><span data-sub-count>128 萬</span>位訂閱者<span class="dot">·</span>9 部影片</div>
+      <p class="desc">用鏡頭帶你走進澳門：世遺老城區、葡式風情、街頭美食與小城日常。景點資料依據澳門特別行政區政府公開資訊整理。</p>
+    </div>
+    <div class="ch-actions">
+      <button class="btn-sub" data-sub-btn>訂閱</button>
+      <button class="btn-join">加入會員</button>
+      <button class="btn-ghost">⋯</button>
+    </div>
+  </section>
+
+  <nav class="tabs">
+    <a href="index.html" class="active">首頁</a>
+    <a href="videos.html">影片</a>
+    <a href="videos.html">播放清單</a>
+    <a href="about.html">關於澳門</a>
+  </nav>
+
+  <section class="featured">
+    <a class="fthumb" href="watch.html?v=dasamba">
+      <img src="assets/dasamba.jpg" alt="大三巴牌坊">
+    </a>
+    <div class="fbody">
+      <div class="tagline">精選影片 · 世遺</div>
+      <h2>大三巴牌坊｜一場大火燒剩的牆，成了澳門的臉</h2>
+      <p>1835 年大火之後，聖保祿教堂只剩這片 25.5 米寬的前壁。五層立面上，葡式柱頭、菊花浮雕與東方紋樣擠在同一個畫面裡——它比整座教堂更有名，也成了澳門最常被看見的那張臉。</p>
+      <p style="color:var(--muted);font-size:12.5px">120 萬次觀看 · 3 個月前 · 08:42</p>
+      <div class="watch">
+        <a class="btn-sub" href="watch.html?v=dasamba">▶ 立即觀看</a>
+        <a class="btn-ghost" href="videos.html">所有影片</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="sect"><h3>最新影片</h3><div class="line"></div><a class="more" href="videos.html">查看全部 ›</a></div>
+  <div class="grid" data-grid data-limit="6"></div>
+
+  <div class="sect"><h3>播放清單</h3><div class="line"></div></div>
+  <div class="pl-grid" data-playlists></div>
+
+  <div class="sect"><h3>頻道簡介</h3><div class="line"></div><a class="more" href="about.html">完整介紹 ›</a></div>
+  <p style="color:var(--muted);max-width:760px;line-height:1.9">
+    澳門位於珠江口西側，由澳門半島、氹仔、路環與路氹填海區組成，面積約 33 平方公里，人口約 68 萬，是全世界人口密度最高的城市之一。
+    2005 年，「澳門歷史城區」的 22 處建築與 8 個前地列入世界文化遺產，也是中國第 31 處世界遺產。
+    <a href="about.html" style="color:var(--blue)">閱讀完整介紹 ›</a>
+  </p>
+
+</main>
+
+<footer class="footer">
+  <b>MacauTube · 澳門頻道</b><br>
+  本站為 YouTube 頻道頁面風格的示範作品，並非官方頻道，影片內容為示意，不含實際播放資源。<br>
+  相片取自公開網絡，僅作個人學習與展示用途；景點資料整理自澳門特別行政區政府公開資訊。<br>
+  <span style="opacity:.7">© 2026 MacauTube Demo</span>
+</footer>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>

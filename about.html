@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>關於澳門 | 澳門 Macau 頻道</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="header">
+  <button class="burger" aria-label="選單">☰</button>
+  <a class="brand" href="index.html"><span class="mark">▶</span><span>MacauTube<small>澳門頻道</small></span></a>
+  <div class="grow">
+    <form class="search" data-search-form>
+      <input data-search-input type="search" placeholder="搜尋澳門景點、美食、世遺" aria-label="搜尋">
+      <button type="submit" aria-label="搜尋">🔍</button>
+    </form>
+  </div>
+  <div class="actions">
+    <button class="icon-btn hide-sm" title="建立">＋</button>
+    <button class="icon-btn" onclick="toggleTheme()" title="切換深淺色"><span data-theme-label>☾</span></button>
+    <button class="icon-btn hide-sm" title="通知">🔔</button>
+    <div class="avatar-sm">澳</div>
+  </div>
+</header>
+
+<nav class="rail">
+  <a href="index.html"><span class="ic">🏠</span>首頁</a>
+  <a href="videos.html"><span class="ic">🎬</span>影片</a>
+  <a href="videos.html?q=世遺"><span class="ic">🔥</span>發燒</a>
+  <a href="about.html" class="active"><span class="ic">ℹ</span>關於澳門</a>
+</nav>
+
+<div class="shell">
+<main class="main wrap">
+
+  <section class="about-hero">
+    <img src="assets/senado.jpg" alt="議事亭前地">
+    <div class="txt">
+      <h1>澳門：33 平方公里的小城</h1>
+      <p>由一個漁村、一個貿易中轉港，到今日的特別行政區。四百年來，教堂與廟宇在同一條街上，葡式碎石與中式騎樓在同一個轉角。</p>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="stat"><div class="n">33<small>km²</small></div><div class="l">陸地面積（含填海區）</div></div>
+    <div class="stat"><div class="n">68<small>萬</small></div><div class="l">常住人口</div></div>
+    <div class="stat"><div class="n">22<small>處</small></div><div class="l">世遺歷史建築</div></div>
+    <div class="stat"><div class="n">1557<small>年</small></div><div class="l">葡萄牙人正式居留</div></div>
+  </div>
+
+  <section class="prose">
+    <h3 style="font-size:18px;font-weight:600;margin-bottom:14px">這座城市是怎麼長成的</h3>
+    <p>澳門位於珠江口西側，與珠海相鄰，由<span class="k">澳門半島</span>、<span class="k">氹仔</span>、<span class="k">路環</span>以及路氹填海區組成。它的陸地面積只有約 33 平方公里，卻住了約 68 萬人，是世界上人口密度最高的城市之一。</p>
+    <p>16 世紀中葉，葡萄牙人登岸定居，澳門成為東西方貿易與傳教的中轉站。教堂、炮台、碎石廣場沿著山勢與海岸線一層層疊上去；華人的廟宇、騎樓與市集，就夾在這些葡式建築之間。這種「兩套城市肌理疊在一起」的狀態，最後成了澳門最獨特的樣貌。</p>
+    <p>1999 年 12 月 20 日，澳門特別行政區成立，實行「一國兩制」、「澳人治澳」、高度自治。2005 年，「澳門歷史城區」列入世界文化遺產，22 處歷史建築與 8 個前地，把四百年濃縮在一條可以步行的路線裡。</p>
+  </section>
+
+  <div class="sect"><h3>時間線</h3><div class="line"></div></div>
+  <div class="timeline" id="timeline"></div>
+
+  <div class="sect"><h3>世遺路線：由媽閣廟走到大三巴</h3><div class="line"></div><a class="more" href="videos.html">看世遺影片 ›</a></div>
+  <div class="grid" data-grid data-cat="世遺" data-limit="4"></div>
+
+  <div class="sect"><h3>吃在澳門</h3><div class="line"></div></div>
+  <div class="two-col" id="food"></div>
+
+  <div class="sect"><h3>實用資訊</h3><div class="line"></div></div>
+  <div class="two-col">
+    <div class="info-card" id="facts"></div>
+    <div class="info-card">
+      <h4>怎麼來、怎麼走</h4>
+      <p style="font-size:13.5px;line-height:1.9;color:var(--muted)">
+        由香港或珠海過來，可以走港珠澳大橋，或從關閘、橫琴口岸入境；機場就在氹仔，落地後 15 分鐘可到路氹的酒店區。<br><br>
+        市內以巴士最方便，氹仔有輕軌線連接碼頭、機場與路氹各站；半島舊城區景點密集，基本上靠步行就夠，一天走完世遺路線大約 5 至 6 小時。<br><br>
+        10 月至 12 月是最舒服的季節，乾爽少雨；夏天濕熱，午後常有雷雨，行程建議排在上午與傍晚。
+      </p>
+    </div>
+  </div>
+
+  <div class="sect"><h3>熱門標籤</h3><div class="line"></div></div>
+  <div class="tag-cloud">
+    <a class="chip" href="videos.html?q=大三巴">#大三巴</a>
+    <a class="chip" href="videos.html?q=議事亭">#議事亭前地</a>
+    <a class="chip" href="videos.html?q=媽閣">#媽閣廟</a>
+    <a class="chip" href="videos.html?q=龍環">#龍環葡韻</a>
+    <a class="chip" href="videos.html?q=葡撻">#葡撻</a>
+    <a class="chip" href="videos.html?q=官也街">#官也街</a>
+    <a class="chip" href="videos.html?q=東望洋">#東望洋燈塔</a>
+    <a class="chip" href="videos.html?q=夜景">#澳門夜景</a>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <b>MacauTube · 澳門頻道</b><br>
+  本站為 YouTube 頻道頁面風格的示範作品，並非官方頻道，影片內容為示意，不含實際播放資源。<br>
+  相片取自公開網絡，僅作個人學習與展示用途；景點資料整理自澳門特別行政區政府公開資訊。
+</footer>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/main.js"></script>
+<script>
+  document.getElementById("timeline").innerHTML = ABOUT.history.map(function (h) {
+    return '<div class="tl"><div class="y">' + h.y + "</div><h4>" + h.h + "</h4><p>" + h.p + "</p></div>";
+  }).join("");
+
+  document.getElementById("food").innerHTML = ABOUT.food.map(function (f) {
+    return '<div class="info-card"><h4>' + f.h + "</h4><p style='font-size:13.5px;line-height:1.8;color:var(--muted)'>" + f.p + "</p></div>";
+  }).join("");
+
+  document.getElementById("facts").innerHTML =
+    "<h4>基本資料</h4>" +
+    ABOUT.facts.map(function (kv) {
+      return '<div class="kv"><span>' + kv[0] + "</span><span>" + kv[1] + "</span></div>";
+    }).join("");
+</script>
+</body>
+</html>

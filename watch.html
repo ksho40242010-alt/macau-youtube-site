@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>觀看影片 | 澳門 Macau 頻道</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="header">
+  <button class="burger" aria-label="選單">☰</button>
+  <a class="brand" href="index.html"><span class="mark">▶</span><span>MacauTube<small>澳門頻道</small></span></a>
+  <div class="grow">
+    <form class="search" data-search-form>
+      <input data-search-input type="search" placeholder="搜尋澳門景點、美食、世遺" aria-label="搜尋">
+      <button type="submit" aria-label="搜尋">🔍</button>
+    </form>
+  </div>
+  <div class="actions">
+    <button class="icon-btn hide-sm" title="建立">＋</button>
+    <button class="icon-btn" onclick="toggleTheme()" title="切換深淺色"><span data-theme-label>☾</span></button>
+    <button class="icon-btn hide-sm" title="通知">🔔</button>
+    <div class="avatar-sm">澳</div>
+  </div>
+</header>
+
+<nav class="rail">
+  <a href="index.html"><span class="ic">🏠</span>首頁</a>
+  <a href="videos.html" class="active"><span class="ic">🎬</span>影片</a>
+  <a href="videos.html?q=世遺"><span class="ic">🔥</span>發燒</a>
+  <a href="about.html"><span class="ic">ℹ</span>關於澳門</a>
+</nav>
+
+<div class="shell">
+<main class="main" data-watch>
+  <div class="watch">
+
+    <div>
+      <div class="player">
+        <img data-w-poster src="assets/dasamba.jpg" alt="影片封面">
+        <button class="bigplay" data-bigplay aria-label="播放"><i>▶</i></button>
+        <div class="bar">
+          <div class="track"><div class="fill"></div></div>
+          <div class="ctl">
+            <span>▶</span><span>🔊</span><span class="time">00:00 / 08:42</span>
+          </div>
+        </div>
+      </div>
+
+      <h1 class="w-title" data-w-title>大三巴牌坊</h1>
+      <div class="w-sub">
+        <span data-w-views>120 萬次觀看</span><span class="dot">·</span>
+        <span data-w-date>3 個月前</span><span class="dot">·</span>
+        <span data-w-cat>#世遺</span>
+      </div>
+
+      <div class="w-actions">
+        <button class="pill" data-like>👍 <span data-w-likes>8.6 萬</span></button>
+        <button class="pill">👎</button>
+        <button class="pill">↗ 分享</button>
+        <button class="pill">⤓ 下載</button>
+        <button class="pill">＋ 儲存</button>
+        <button class="pill">⋯</button>
+      </div>
+
+      <div class="ch-box">
+        <div class="av">澳</div>
+        <div class="who">
+          <h4>澳門 Macau 頻道 <span style="color:var(--muted);font-size:11px">✓</span></h4>
+          <p>128 萬位訂閱者</p>
+        </div>
+        <button class="btn-sub" data-sub-btn>訂閱</button>
+        <button class="btn-ghost">🔔</button>
+      </div>
+
+      <div class="desc-box" data-w-desc></div>
+
+      <section class="comments">
+        <h4><span data-w-cmt>1,240</span> 則留言 · 排序：熱門</h4>
+
+        <div class="cmt">
+          <div class="av" style="background:#0b7a5d">陳</div>
+          <div class="body">
+            <div class="name">陳家豪 <span>2 天前</span></div>
+            <p>住澳門十幾年，每次帶朋友去大三巴都係行這條樓梯。片入面講的五層立面，好多細節我都是看完才留意到，多謝整理。</p>
+            <div class="react"><span>👍 128</span><span>回覆</span></div>
+          </div>
+        </div>
+
+        <div class="cmt">
+          <div class="av" style="background:#8b5cf6">M</div>
+          <div class="body">
+            <div class="name">Ming_旅人 <span>3 天前</span></div>
+            <p>上星期跟住條路線行，早上八點半到真係冇咩人，光線剛好打在正面。建議大家唔好中午去，背光拍到黑一片。</p>
+            <div class="react"><span>👍 86</span><span>回覆</span></div>
+          </div>
+        </div>
+
+        <div class="cmt">
+          <div class="av" style="background:#c8102e">阿</div>
+          <div class="body">
+            <div class="name">阿雯 <span>1 週前</span></div>
+            <p>想問下片尾提到的世遺路線一共幾多站？由媽閣廟行到大三巴大概要幾耐？</p>
+            <div class="react"><span>👍 42</span><span>回覆</span></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <aside>
+      <h4 style="font-size:14px;font-weight:600;margin-bottom:12px">接下來播放</h4>
+      <div data-side></div>
+    </aside>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <b>MacauTube · 澳門頻道</b><br>
+  本站為 YouTube 頻道頁面風格的示範作品，並非官方頻道，影片內容為示意，不含實際播放資源。<br>
+  相片取自公開網絡，僅作個人學習與展示用途；景點資料整理自澳門特別行政區政府公開資訊。
+</footer>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/main.js"></script>
+<script>
+  document.querySelector("[data-bigplay]").addEventListener("click", function () {
+    this.style.display = "none";
+    const fill = document.querySelector(".player .fill");
+    const time = document.querySelector(".player .time");
+    fill.style.transition = "width 6s linear";
+    fill.style.width = "58%";
+    time.textContent = "播放中（示範畫面）";
+  });
+</script>
+</body>
+</html>
